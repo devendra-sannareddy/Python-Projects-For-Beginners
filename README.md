@@ -20,6 +20,7 @@ I'm a Computer Science Engineering student passionate about programming, problem
 | [Hello Program](hello.py) | Basic Python greeting application |
 | [Calculator](calculator.py) | Performs basic arithmetic operations |
 | [Student Marks Calculator](Student_Marks_calculator.py) | Calculates total, average and grades |
+| [To-Do List Application](todo_list.py) | Add, view and delete tasks with permanent JSON storage |
 
 ## 📚 Currently Learning
 
