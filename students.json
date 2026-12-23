@@ -1,0 +1,38 @@
+[
+    {
+        "name": "deva",
+        "roll_number": "01",
+        "marks": [
+            70.0,
+            80.0,
+            90.0
+        ],
+        "total": 240.0,
+        "average": 80.0,
+        "grade": "B"
+    },
+    {
+        "name": "praveen",
+        "roll_number": "02",
+        "marks": [
+            60.0,
+            55.0,
+            62.0
+        ],
+        "total": 177.0,
+        "average": 59.0,
+        "grade": "D"
+    },
+    {
+        "name": "vinay",
+        "roll_number": "03",
+        "marks": [
+            33.0,
+            25.0,
+            50.0
+        ],
+        "total": 108.0,
+        "average": 36.0,
+        "grade": "Fail"
+    }
+]
