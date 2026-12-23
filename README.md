@@ -21,8 +21,7 @@ I'm a Computer Science Engineering student passionate about programming, problem
 | [Calculator](calculator.py) | Performs basic arithmetic operations |
 | [Student Marks Calculator](Student_Marks_calculator.py) | Calculates total, average and grades |
 | [To-Do List Application](todo_list.py) | Add, view and delete tasks with permanent JSON storage |
-| Personal Expense Tracker | Python | Add, view, search, delete expenses and calculate total spending with JSON storage |
-
+| [Personal Expense Tracker](expense_tracker.py) | Add, view, search, and delete expenses; calculate total spending with JSON storage |
 ## 📚 Currently Learning
 
 - Python Programming
