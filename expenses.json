@@ -1,0 +1,12 @@
+[
+    {
+        "amount": 300.0,
+        "category": "travel",
+        "description": "bus ticket"
+    },
+    {
+        "amount": 500.0,
+        "category": "food",
+        "description": "lunch"
+    }
+]
